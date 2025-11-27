@@ -1,0 +1,37 @@
+﻿@model ElectronicSignature.ViewModels.UserSignatureViewModel
+
+@{
+    ViewData["Title"] = "Create User Signature";
+}
+
+<h2>@ViewData["Title"]</h2>
+
+<form asp-action="Create" method="post" enctype="multipart/form-data">
+    <div class="form-group">
+        <label asp-for="UserId" class="control-label">User</label>
+        <select asp-for="UserId" class="form-control" asp-items="Model.Users">
+            <option value="">Select a User</option>
+        </select>
+        <span asp-validation-for="UserId" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="SignatureImage" class="control-label">Signature Image</label>
+        <input asp-for="SignatureImage" class="form-control" type="file" />
+        <span asp-validation-for="SignatureImage" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="SignedDate" class="control-label">Signed Date</label>
+        <input asp-for="SignedDate" class="form-control" />
+        <span asp-validation-for="SignedDate" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <input type="submit" value="Save" class="btn btn-primary" />
+        <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+    </div>
+</form>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

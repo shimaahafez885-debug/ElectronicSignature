@@ -1,0 +1,13 @@
+{
+  "dependencies": {
+    "@editorjs/editorjs": "^2.30.5",
+    "@editorjs/header": "^2.8.7",
+    "@editorjs/simple-image": "^1.6.0",
+    "codex-notifier": "^1.1.2",
+    "codex-tooltip": "^1.0.5",
+    "module-name": "^0.0.1-security"
+  },
+  "devDependencies": {
+    "@types/cypress": "^1.1.3"
+  }
+}

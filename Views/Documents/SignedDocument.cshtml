@@ -1,0 +1,23 @@
+﻿@model ElectronicSignature.ViewModel.SignedDocumentViewModel
+
+@{
+    ViewData["Title"] = "Signed Document";
+}
+
+<h2>@ViewData["Title"]</h2>
+
+<div>
+    <label>Document Title:</label>
+    <p>@Model.Title</p>
+</div>
+
+<div>
+    <label>Signed PDF Document:</label>
+    <div id="pdfContainer" style="width: 600px; height: 800px; overflow: auto;">
+        <object data="@Url.Content($"~/uploads/{System.IO.Path.GetFileName(Model.FilePath)}")" type="application/pdf" width="600" height="800"></object>
+    </div>
+</div>
+
+<div>
+    <a href="@Url.Action("DownloadSignedDocument", "Documents", new { id = Model.DocumentId })" class="btn btn-success">Download Signed Document</a>
+</div>

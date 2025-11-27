@@ -1,0 +1,68 @@
+﻿@model ElectronicSignature.ViewModel.DocumentDetailsViewModel
+
+@{
+    ViewData["Title"] = "Edit Document";
+}
+
+<h2>@ViewData["Title"]</h2>
+
+<form asp-action="Edit" method="post">
+    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+    <input type="hidden" asp-for="DocumentId" />
+
+    <div class="form-group">
+        <label asp-for="Title" class="control-label"></label>
+        <input asp-for="Title" class="form-control" />
+        <span asp-validation-for="Title" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="FilePath" class="control-label"></label>
+        <input asp-for="FilePath" class="form-control" readonly />
+        <span asp-validation-for="FilePath" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="UploadDate" class="control-label"></label>
+        <input asp-for="UploadDate" class="form-control" readonly />
+        <span asp-validation-for="UploadDate" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="UploaderName" class="control-label"></label>
+        <input asp-for="UploaderName" class="form-control" readonly />
+        <span asp-validation-for="UploaderName" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="AssignedToName" class="control-label"></label>
+        <input asp-for="AssignedToName" class="form-control" readonly />
+        <span asp-validation-for="AssignedToName" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="IsSigned" class="control-label"></label>
+        <input asp-for="IsSigned" class="form-control" />
+        <span asp-validation-for="IsSigned" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="SignatureFilePath" class="control-label"></label>
+        <input asp-for="SignatureFilePath" class="form-control" />
+        <span asp-validation-for="SignatureFilePath" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <input type="submit" value="Save" class="btn btn-primary" />
+    </div>
+</form>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

@@ -1,0 +1,42 @@
+﻿@model ElectronicSignature.ViewModel.UserViewModel
+
+@{
+    ViewData["Title"] = "User Details";
+}
+
+<h2>@ViewData["Title"]</h2>
+
+<div>
+    <h4>User</h4>
+    <hr />
+    <dl class="row">
+        <dt class="col-sm-2">
+            User Name
+        </dt>
+        <dd class="col-sm-10">
+            @Model.UserName
+        </dd>
+        <dt class="col-sm-2">
+            Email
+        </dt>
+        <dd class="col-sm-10">
+            @Model.Email
+        </dd>
+        <dt class="col-sm-2">
+            Role
+        </dt>
+        <dd class="col-sm-10">
+            @Model.AvailableRoles.FirstOrDefault(r => r.Value == @Model.RoleId.ToString())?.Text
+        </dd>
+        <dt class="col-sm-2">
+            Department
+        </dt>
+        <dd class="col-sm-10">
+            @Model.AvailableDepartments.FirstOrDefault(d => d.Value == @Model.DepartmentId.ToString())?.Text
+        </dd>
+    </dl>
+</div>
+<div>
+    <a asp-action="Edit" asp-route-id="@Model.UserId">Edit</a> |
+    <a asp-action="Index">Back to List</a>
+</div>

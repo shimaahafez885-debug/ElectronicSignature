@@ -1,0 +1,1153 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\water\\ElectronicSignature\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\ElectronicSignature.bundle.scp.css",
+      "PackagePath": "staticwebassets\\ElectronicSignature.bundle.scp.css"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\README.md",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\README.md"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\dist\\editorjs.mjs",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\dist\\editorjs.mjs"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\dist\\editorjs.umd.js",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\dist\\editorjs.umd.js"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\dist\\editorjs.umd.min.js",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\dist\\editorjs.umd.min.js"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\dist\\vendor.LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\dist\\vendor.LICENSE.txt"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\package.json",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\package.json"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\api\\block.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\api\\block.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\api\\blocks.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\api\\blocks.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\api\\caret.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\api\\caret.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\api\\events.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\api\\events.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\api\\i18n.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\api\\i18n.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\api\\index.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\api\\index.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\api\\inline-toolbar.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\api\\inline-toolbar.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\api\\listeners.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\api\\listeners.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\api\\notifier.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\api\\notifier.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\api\\readonly.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\api\\readonly.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\api\\sanitizer.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\api\\sanitizer.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\api\\saver.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\api\\saver.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\api\\selection.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\api\\selection.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\api\\styles.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\api\\styles.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\api\\toolbar.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\api\\toolbar.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\api\\tools.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\api\\tools.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\api\\tooltip.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\api\\tooltip.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\api\\ui.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\api\\ui.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\block-tunes\\block-tune-data.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\block-tunes\\block-tune-data.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\block-tunes\\block-tune.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\block-tunes\\block-tune.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\block-tunes\\index.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\block-tunes\\index.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\configs\\conversion-config.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\configs\\conversion-config.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\configs\\editor-config.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\configs\\editor-config.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\configs\\i18n-config.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\configs\\i18n-config.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\configs\\i18n-dictionary.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\configs\\i18n-dictionary.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\configs\\index.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\configs\\index.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\configs\\log-levels.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\configs\\log-levels.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\configs\\paste-config.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\configs\\paste-config.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\configs\\sanitizer-config.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\configs\\sanitizer-config.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\data-formats\\block-data.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\data-formats\\block-data.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\data-formats\\block-id.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\data-formats\\block-id.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\data-formats\\index.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\data-formats\\index.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\data-formats\\output-data.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\data-formats\\output-data.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\events\\block\\Base.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\events\\block\\Base.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\events\\block\\BlockAdded.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\events\\block\\BlockAdded.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\events\\block\\BlockChanged.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\events\\block\\BlockChanged.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\events\\block\\BlockMoved.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\events\\block\\BlockMoved.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\events\\block\\BlockRemoved.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\events\\block\\BlockRemoved.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\events\\block\\index.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\events\\block\\index.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\index.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\index.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\tools\\adapters\\base-tool-adapter.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\tools\\adapters\\base-tool-adapter.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\tools\\adapters\\block-tool-adapter.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\tools\\adapters\\block-tool-adapter.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\tools\\adapters\\block-tune-adapter.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\tools\\adapters\\block-tune-adapter.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\tools\\adapters\\inline-tool-adapter.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\tools\\adapters\\inline-tool-adapter.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\tools\\adapters\\tool-factory.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\tools\\adapters\\tool-factory.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\tools\\adapters\\tool-type.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\tools\\adapters\\tool-type.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\tools\\adapters\\tools-collection.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\tools\\adapters\\tools-collection.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\tools\\block-tool-data.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\tools\\block-tool-data.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\tools\\block-tool.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\tools\\block-tool.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\tools\\hook-events.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\tools\\hook-events.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\tools\\index.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\tools\\index.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\tools\\inline-tool.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\tools\\inline-tool.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\tools\\menu-config.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\tools\\menu-config.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\tools\\paste-events.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\tools\\paste-events.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\tools\\tool-config.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\tools\\tool-config.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\tools\\tool-settings.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\tools\\tool-settings.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\tools\\tool.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\tools\\tool.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\utils\\popover\\hint.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\utils\\popover\\hint.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\utils\\popover\\index.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\utils\\popover\\index.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\utils\\popover\\popover-event.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\utils\\popover\\popover-event.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\utils\\popover\\popover-item-type.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\utils\\popover\\popover-item-type.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\utils\\popover\\popover-item.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\utils\\popover\\popover-item.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\editorjs\\types\\utils\\popover\\popover.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\editorjs\\types\\utils\\popover\\popover.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\header\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\header"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\header\\README.md",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\header\\README.md"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\header\\dist\\header.mjs",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\header\\dist\\header.mjs"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\header\\dist\\header.umd.js",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\header\\dist\\header.umd.js"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\header\\dist\\header.umd.min.js",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\header\\dist\\header.umd.min.js"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\header\\dist\\index.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\header\\dist\\index.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\header\\package.json",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\header\\package.json"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\image\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\image"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\image\\README.md",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\image\\README.md"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\image\\dist\\image.mjs",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\image\\dist\\image.mjs"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\image\\dist\\image.umd.js",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\image\\dist\\image.umd.js"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\image\\dist\\image.umd.min.js",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\image\\dist\\image.umd.min.js"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\image\\dist\\index.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\image\\dist\\index.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\image\\dist\\types\\types.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\image\\dist\\types\\types.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\image\\dist\\ui.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\image\\dist\\ui.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\image\\dist\\uploader.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\image\\dist\\uploader.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\image\\dist\\utils\\dom.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\image\\dist\\utils\\dom.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\image\\dist\\utils\\isPromise.d.ts",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\image\\dist\\utils\\isPromise.d.ts"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\editorjs\\image\\package.json",
+      "PackagePath": "staticwebassets\\lib\\editorjs\\image\\package.json"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\images\\altText_add.svg",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\images\\altText_add.svg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\images\\altText_done.svg",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\images\\altText_done.svg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\images\\annotation-check.svg",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\images\\annotation-check.svg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\images\\annotation-comment.svg",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\images\\annotation-comment.svg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\images\\annotation-help.svg",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\images\\annotation-help.svg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\images\\annotation-insert.svg",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\images\\annotation-insert.svg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\images\\annotation-key.svg",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\images\\annotation-key.svg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\images\\annotation-newparagraph.svg",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\images\\annotation-newparagraph.svg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\images\\annotation-noicon.svg",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\images\\annotation-noicon.svg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\images\\annotation-note.svg",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\images\\annotation-note.svg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\images\\annotation-paperclip.svg",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\images\\annotation-paperclip.svg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\images\\annotation-paragraph.svg",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\images\\annotation-paragraph.svg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\images\\annotation-pushpin.svg",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\images\\annotation-pushpin.svg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\images\\cursor-editorFreeHighlight.svg",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\images\\cursor-editorFreeHighlight.svg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\images\\cursor-editorFreeText.svg",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\images\\cursor-editorFreeText.svg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\images\\cursor-editorInk.svg",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\images\\cursor-editorInk.svg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\images\\cursor-editorTextHighlight.svg",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\images\\cursor-editorTextHighlight.svg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\images\\editor-toolbar-delete.svg",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\images\\editor-toolbar-delete.svg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\images\\loading-icon.gif",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\images\\loading-icon.gif"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\images\\toolbarButton-editorHighlight.svg",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\images\\toolbarButton-editorHighlight.svg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\images\\toolbarButton-menuArrow.svg",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\images\\toolbarButton-menuArrow.svg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\pdf-lib.min.mjs\\images\\altText_add.svg",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\pdf-lib.min.mjs\\images\\altText_add.svg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\pdf-lib.min.mjs\\images\\altText_done.svg",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\pdf-lib.min.mjs\\images\\altText_done.svg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\pdf-lib.min.mjs\\images\\annotation-check.svg",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\pdf-lib.min.mjs\\images\\annotation-check.svg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\pdf-lib.min.mjs\\images\\annotation-comment.svg",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\pdf-lib.min.mjs\\images\\annotation-comment.svg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\pdf-lib.min.mjs\\images\\annotation-help.svg",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\pdf-lib.min.mjs\\images\\annotation-help.svg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\pdf-lib.min.mjs\\images\\annotation-insert.svg",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\pdf-lib.min.mjs\\images\\annotation-insert.svg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\pdf-lib.min.mjs\\images\\annotation-key.svg",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\pdf-lib.min.mjs\\images\\annotation-key.svg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\pdf-lib.min.mjs\\images\\annotation-newparagraph.svg",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\pdf-lib.min.mjs\\images\\annotation-newparagraph.svg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\pdf-lib.min.mjs\\images\\annotation-noicon.svg",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\pdf-lib.min.mjs\\images\\annotation-noicon.svg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\pdf-lib.min.mjs\\images\\annotation-note.svg",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\pdf-lib.min.mjs\\images\\annotation-note.svg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\pdf-lib.min.mjs\\images\\annotation-paperclip.svg",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\pdf-lib.min.mjs\\images\\annotation-paperclip.svg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\pdf-lib.min.mjs\\images\\annotation-paragraph.svg",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\pdf-lib.min.mjs\\images\\annotation-paragraph.svg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\pdf-lib.min.mjs\\images\\annotation-pushpin.svg",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\pdf-lib.min.mjs\\images\\annotation-pushpin.svg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\pdf-lib.min.mjs\\images\\cursor-editorFreeHighlight.svg",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\pdf-lib.min.mjs\\images\\cursor-editorFreeHighlight.svg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\pdf-lib.min.mjs\\images\\cursor-editorFreeText.svg",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\pdf-lib.min.mjs\\images\\cursor-editorFreeText.svg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\pdf-lib.min.mjs\\images\\cursor-editorInk.svg",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\pdf-lib.min.mjs\\images\\cursor-editorInk.svg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\pdf-lib.min.mjs\\images\\cursor-editorTextHighlight.svg",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\pdf-lib.min.mjs\\images\\cursor-editorTextHighlight.svg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\pdf-lib.min.mjs\\images\\editor-toolbar-delete.svg",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\pdf-lib.min.mjs\\images\\editor-toolbar-delete.svg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\pdf-lib.min.mjs\\images\\loading-icon.gif",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\pdf-lib.min.mjs\\images\\loading-icon.gif"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\pdf-lib.min.mjs\\images\\toolbarButton-editorHighlight.svg",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\pdf-lib.min.mjs\\images\\toolbarButton-editorHighlight.svg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\pdf-lib.min.mjs\\images\\toolbarButton-menuArrow.svg",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\pdf-lib.min.mjs\\images\\toolbarButton-menuArrow.svg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\pdf-lib.min.mjs\\pdf.min.mjs",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\pdf-lib.min.mjs\\pdf.min.mjs"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\pdf-lib.min.mjs\\pdf.mjs",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\pdf-lib.min.mjs\\pdf.mjs"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\pdf-lib.min.mjs\\pdf.mjs.map",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\pdf-lib.min.mjs\\pdf.mjs.map"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\pdf-lib.min.mjs\\pdf.sandbox.min.mjs",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\pdf-lib.min.mjs\\pdf.sandbox.min.mjs"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\pdf-lib.min.mjs\\pdf.sandbox.mjs",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\pdf-lib.min.mjs\\pdf.sandbox.mjs"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\pdf-lib.min.mjs\\pdf.sandbox.mjs.map",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\pdf-lib.min.mjs\\pdf.sandbox.mjs.map"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\pdf-lib.min.mjs\\pdf.worker.min.mjs",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\pdf-lib.min.mjs\\pdf.worker.min.mjs"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\pdf-lib.min.mjs\\pdf.worker.mjs",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\pdf-lib.min.mjs\\pdf.worker.mjs"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\pdf-lib.min.mjs\\pdf.worker.mjs.map",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\pdf-lib.min.mjs\\pdf.worker.mjs.map"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\pdf-lib.min.mjs\\pdf_viewer.css",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\pdf-lib.min.mjs\\pdf_viewer.css"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\pdf-lib.min.mjs\\pdf_viewer.min.css",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\pdf-lib.min.mjs\\pdf_viewer.min.css"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\pdf-lib.min.mjs\\pdf_viewer.mjs",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\pdf-lib.min.mjs\\pdf_viewer.mjs"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\pdf-lib.min.mjs\\pdf_viewer.mjs.map",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\pdf-lib.min.mjs\\pdf_viewer.mjs.map"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\pdf.min.mjs",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\pdf.min.mjs"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\pdf.mjs",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\pdf.mjs"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\pdf.mjs.map",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\pdf.mjs.map"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\pdf.sandbox.min.mjs",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\pdf.sandbox.min.mjs"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\pdf.sandbox.mjs",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\pdf.sandbox.mjs"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\pdf.sandbox.mjs.map",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\pdf.sandbox.mjs.map"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\pdf.worker.min.mjs",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\pdf.worker.min.mjs"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\pdf.worker.mjs",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\pdf.worker.mjs"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\pdf.worker.mjs.map",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\pdf.worker.mjs.map"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\pdf_viewer.css",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\pdf_viewer.css"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\pdf_viewer.min.css",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\pdf_viewer.min.css"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\pdf_viewer.mjs",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\pdf_viewer.mjs"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\lib\\pdf.js\\pdf_viewer.mjs.map",
+      "PackagePath": "staticwebassets\\lib\\pdf.js\\pdf_viewer.mjs.map"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\040ab12b-2d55-4618-8290-eed9aea60c1e_picography-viewing-space-small-1-600x400.jpg",
+      "PackagePath": "staticwebassets\\uploads\\040ab12b-2d55-4618-8290-eed9aea60c1e_picography-viewing-space-small-1-600x400.jpg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\0a038fa8-2ebb-4c7b-a968-5c06464d4a77_moon2.jpg",
+      "PackagePath": "staticwebassets\\uploads\\0a038fa8-2ebb-4c7b-a968-5c06464d4a77_moon2.jpg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\1095a9a5-053b-4a71-8e52-d0444ff8d591_a4edfad8-05d1-4838-8a1c-4b6178ac454d_numbers (5).docx",
+      "PackagePath": "staticwebassets\\uploads\\1095a9a5-053b-4a71-8e52-d0444ff8d591_a4edfad8-05d1-4838-8a1c-4b6178ac454d_numbers (5).docx"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\10f6c2e4-6d31-4ed1-bd36-d7324e8ff177_array.txt",
+      "PackagePath": "staticwebassets\\uploads\\10f6c2e4-6d31-4ed1-bd36-d7324e8ff177_array.txt"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\1645a9a1-1e59-4e3b-a438-7f21f80d09a5_Copy of mac address.xlsx",
+      "PackagePath": "staticwebassets\\uploads\\1645a9a1-1e59-4e3b-a438-7f21f80d09a5_Copy of mac address.xlsx"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\24477df5-b5dc-4173-b392-f598c998e874_stars1.png",
+      "PackagePath": "staticwebassets\\uploads\\24477df5-b5dc-4173-b392-f598c998e874_stars1.png"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\24c51b3d-7aa4-4fd3-ae9d-a3f7514f985e_45.pdf",
+      "PackagePath": "staticwebassets\\uploads\\24c51b3d-7aa4-4fd3-ae9d-a3f7514f985e_45.pdf"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\2787c594-1465-48c9-9a52-730f2505dd53_Getting Started with the Entity Framework 4.1 using ASP.NET MVC (3).pdf",
+      "PackagePath": "staticwebassets\\uploads\\2787c594-1465-48c9-9a52-730f2505dd53_Getting Started with the Entity Framework 4.1 using ASP.NET MVC (3).pdf"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\32782c6d-9fe8-480d-8c12-f654891ca76d_moon2.jpg",
+      "PackagePath": "staticwebassets\\uploads\\32782c6d-9fe8-480d-8c12-f654891ca76d_moon2.jpg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\3769dc2b-810d-47ed-b4a9-37a89477644b_apiweb.txt",
+      "PackagePath": "staticwebassets\\uploads\\3769dc2b-810d-47ed-b4a9-37a89477644b_apiweb.txt"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\37ff76ec-4449-47f4-a415-632d6b825b89_45.pdf",
+      "PackagePath": "staticwebassets\\uploads\\37ff76ec-4449-47f4-a415-632d6b825b89_45.pdf"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\4220e45d-7bab-4e2b-956e-3c363de2f559_apiweb.txt",
+      "PackagePath": "staticwebassets\\uploads\\4220e45d-7bab-4e2b-956e-3c363de2f559_apiweb.txt"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\4260f3f7-f00b-4c27-8cc8-5d0e6d135fd7_stars1.png",
+      "PackagePath": "staticwebassets\\uploads\\4260f3f7-f00b-4c27-8cc8-5d0e6d135fd7_stars1.png"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\4414e097-74c7-4c98-9e7b-ce2fc92ae9ea_45.pdf",
+      "PackagePath": "staticwebassets\\uploads\\4414e097-74c7-4c98-9e7b-ce2fc92ae9ea_45.pdf"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\447aa82b-156c-47fd-9b36-a021982b4657_45.pdf",
+      "PackagePath": "staticwebassets\\uploads\\447aa82b-156c-47fd-9b36-a021982b4657_45.pdf"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\458765f4-8e77-4cce-b8a9-2793b808ef1c_array.txt",
+      "PackagePath": "staticwebassets\\uploads\\458765f4-8e77-4cce-b8a9-2793b808ef1c_array.txt"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\46cd2706-e82d-43f5-b0c2-b0677bbd433d_Getting Started with the Entity Framework 4.1 using ASP.NET MVC (1).pdf",
+      "PackagePath": "staticwebassets\\uploads\\46cd2706-e82d-43f5-b0c2-b0677bbd433d_Getting Started with the Entity Framework 4.1 using ASP.NET MVC (1).pdf"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\4bb80dca-6e37-433f-ac6b-a8563d854790_general_search.txt",
+      "PackagePath": "staticwebassets\\uploads\\4bb80dca-6e37-433f-ac6b-a8563d854790_general_search.txt"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\4fc31d29-936a-4dbd-ae3a-9826d0554cab_45.pdf",
+      "PackagePath": "staticwebassets\\uploads\\4fc31d29-936a-4dbd-ae3a-9826d0554cab_45.pdf"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\51c361fd-c47d-4cfb-9762-57ef19d70f90_a4edfad8-05d1-4838-8a1c-4b6178ac454d_numbers (5).docx",
+      "PackagePath": "staticwebassets\\uploads\\51c361fd-c47d-4cfb-9762-57ef19d70f90_a4edfad8-05d1-4838-8a1c-4b6178ac454d_numbers (5).docx"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\56c54629-0469-4755-8155-32226003c55a.png",
+      "PackagePath": "staticwebassets\\uploads\\56c54629-0469-4755-8155-32226003c55a.png"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\5dec8d0e-58c7-4a7c-8f6e-456495ec5293_media.jpeg",
+      "PackagePath": "staticwebassets\\uploads\\5dec8d0e-58c7-4a7c-8f6e-456495ec5293_media.jpeg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\607cc952-dccf-4e6f-9088-92a22b4c5fd2_Copy of mac address.xlsx",
+      "PackagePath": "staticwebassets\\uploads\\607cc952-dccf-4e6f-9088-92a22b4c5fd2_Copy of mac address.xlsx"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\62415016-8a46-42df-85bf-aa937e649bd6_45.pdf",
+      "PackagePath": "staticwebassets\\uploads\\62415016-8a46-42df-85bf-aa937e649bd6_45.pdf"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\647df46a-89b8-4a91-80aa-015b8498b431_apiweb.txt",
+      "PackagePath": "staticwebassets\\uploads\\647df46a-89b8-4a91-80aa-015b8498b431_apiweb.txt"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\6719e3ec-faab-4caa-ab57-d2f824cf847c_stars1.png",
+      "PackagePath": "staticwebassets\\uploads\\6719e3ec-faab-4caa-ab57-d2f824cf847c_stars1.png"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\6bd90e5c-3b1d-4d87-92f1-6d12ec117277_array.txt",
+      "PackagePath": "staticwebassets\\uploads\\6bd90e5c-3b1d-4d87-92f1-6d12ec117277_array.txt"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\6e29461d-ad01-4c3f-b200-4f1933e3a955_الشعار.jpg",
+      "PackagePath": "staticwebassets\\uploads\\6e29461d-ad01-4c3f-b200-4f1933e3a955_الشعار.jpg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\6f39ca7f-ddc1-497a-8431-ef26c4c1fa82_picography-viewing-space-small-1-600x400.jpg",
+      "PackagePath": "staticwebassets\\uploads\\6f39ca7f-ddc1-497a-8431-ef26c4c1fa82_picography-viewing-space-small-1-600x400.jpg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\80c0cbcd-efd0-44eb-9837-1c15550e37a5.png",
+      "PackagePath": "staticwebassets\\uploads\\80c0cbcd-efd0-44eb-9837-1c15550e37a5.png"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\821206b5-f0b1-45af-9780-1dfa86996327_Download Northwind bak (2).txt",
+      "PackagePath": "staticwebassets\\uploads\\821206b5-f0b1-45af-9780-1dfa86996327_Download Northwind bak (2).txt"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\82a4dcdb-4b17-42ae-8ed5-f6e599cd5f8a_moon2.jpg",
+      "PackagePath": "staticwebassets\\uploads\\82a4dcdb-4b17-42ae-8ed5-f6e599cd5f8a_moon2.jpg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\854f12bb-c1bc-4f46-8137-04019e47e259_media.jpeg",
+      "PackagePath": "staticwebassets\\uploads\\854f12bb-c1bc-4f46-8137-04019e47e259_media.jpeg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\85b77815-fc3d-4743-b97b-d5e143686a88_picography-viewing-space-small-1-600x400.jpg",
+      "PackagePath": "staticwebassets\\uploads\\85b77815-fc3d-4743-b97b-d5e143686a88_picography-viewing-space-small-1-600x400.jpg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\89af7a59-0806-4493-9f42-81092a5b140a_moon2.jpg",
+      "PackagePath": "staticwebassets\\uploads\\89af7a59-0806-4493-9f42-81092a5b140a_moon2.jpg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\8b452216-b985-438b-b59a-71c58c69dfbb_45.pdf",
+      "PackagePath": "staticwebassets\\uploads\\8b452216-b985-438b-b59a-71c58c69dfbb_45.pdf"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\8d810903-5784-4b73-a0b3-ed31aaf8b9a8_moon2.jpg",
+      "PackagePath": "staticwebassets\\uploads\\8d810903-5784-4b73-a0b3-ed31aaf8b9a8_moon2.jpg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\936a488e-3e4b-44fe-9757-1f2079ae58de.png",
+      "PackagePath": "staticwebassets\\uploads\\936a488e-3e4b-44fe-9757-1f2079ae58de.png"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\943fb3d3-1c5a-4740-b248-50b9c2b6f2e5_array.txt",
+      "PackagePath": "staticwebassets\\uploads\\943fb3d3-1c5a-4740-b248-50b9c2b6f2e5_array.txt"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\95feac8f-0a7d-45b9-b406-5511fede49a6_Copy of mac address.xlsx",
+      "PackagePath": "staticwebassets\\uploads\\95feac8f-0a7d-45b9-b406-5511fede49a6_Copy of mac address.xlsx"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\a1035557-4a80-437c-950c-cb66de8c1987.png",
+      "PackagePath": "staticwebassets\\uploads\\a1035557-4a80-437c-950c-cb66de8c1987.png"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\a4edfad8-05d1-4838-8a1c-4b6178ac454d_numbers (6).docx",
+      "PackagePath": "staticwebassets\\uploads\\a4edfad8-05d1-4838-8a1c-4b6178ac454d_numbers (6).docx"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\a4edfad8-05d1-4838-8a1c-4b6178ac454d_numbers.docx",
+      "PackagePath": "staticwebassets\\uploads\\a4edfad8-05d1-4838-8a1c-4b6178ac454d_numbers.docx"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\ac69b1f9-3d55-424d-84bf-c45aa6acc0a4_45.pdf",
+      "PackagePath": "staticwebassets\\uploads\\ac69b1f9-3d55-424d-84bf-c45aa6acc0a4_45.pdf"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\afb42086-cb0c-4e12-b3e3-8b224af703a5_moon2.jpg",
+      "PackagePath": "staticwebassets\\uploads\\afb42086-cb0c-4e12-b3e3-8b224af703a5_moon2.jpg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\b030908e-2744-430c-99fe-a59bf24f6a32_moon2.jpg",
+      "PackagePath": "staticwebassets\\uploads\\b030908e-2744-430c-99fe-a59bf24f6a32_moon2.jpg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\b647930a-8137-4e1f-b6c1-5079d8684f4b_a4edfad8-05d1-4838-8a1c-4b6178ac454d_numbers (1).docx",
+      "PackagePath": "staticwebassets\\uploads\\b647930a-8137-4e1f-b6c1-5079d8684f4b_a4edfad8-05d1-4838-8a1c-4b6178ac454d_numbers (1).docx"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\b647930a-8137-4e1f-b6c1-5079d8684f4b_a4edfad8-05d1-4838-8a1c-4b6178ac454d_numbers (1).html",
+      "PackagePath": "staticwebassets\\uploads\\b647930a-8137-4e1f-b6c1-5079d8684f4b_a4edfad8-05d1-4838-8a1c-4b6178ac454d_numbers (1).html"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\bc0c6570-9751-431d-96ae-8c4e6724158d_45.pdf",
+      "PackagePath": "staticwebassets\\uploads\\bc0c6570-9751-431d-96ae-8c4e6724158d_45.pdf"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\ceb7b1ce-eb49-46e4-a45d-498f8a46294f_Getting Started with the Entity Framework 4.1 using ASP.NET MVC (3).pdf",
+      "PackagePath": "staticwebassets\\uploads\\ceb7b1ce-eb49-46e4-a45d-498f8a46294f_Getting Started with the Entity Framework 4.1 using ASP.NET MVC (3).pdf"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\cf0f027b-1f5f-4876-b923-597895d7c7b1_MOTHER.jpg",
+      "PackagePath": "staticwebassets\\uploads\\cf0f027b-1f5f-4876-b923-597895d7c7b1_MOTHER.jpg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\d07938aa-5bcb-4e8d-8b96-1bced26dc658_b647930a-8137-4e1f-b6c1-5079d8684f4b_a4edfad8-05d1-4838-8a1c-4b6178ac454d_numbers (1).docx",
+      "PackagePath": "staticwebassets\\uploads\\d07938aa-5bcb-4e8d-8b96-1bced26dc658_b647930a-8137-4e1f-b6c1-5079d8684f4b_a4edfad8-05d1-4838-8a1c-4b6178ac454d_numbers (1).docx"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\d07938aa-5bcb-4e8d-8b96-1bced26dc658_b647930a-8137-4e1f-b6c1-5079d8684f4b_a4edfad8-05d1-4838-8a1c-4b6178ac454d_numbers (1).html",
+      "PackagePath": "staticwebassets\\uploads\\d07938aa-5bcb-4e8d-8b96-1bced26dc658_b647930a-8137-4e1f-b6c1-5079d8684f4b_a4edfad8-05d1-4838-8a1c-4b6178ac454d_numbers (1).html"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\da101e1e-54f6-4787-bc14-a655d2387fa7_Copy of mac address.xlsx",
+      "PackagePath": "staticwebassets\\uploads\\da101e1e-54f6-4787-bc14-a655d2387fa7_Copy of mac address.xlsx"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\dcb66efb-ba48-4c98-8aea-5f83d93050cb_moon2.jpg",
+      "PackagePath": "staticwebassets\\uploads\\dcb66efb-ba48-4c98-8aea-5f83d93050cb_moon2.jpg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\defff1a0-d5df-41a7-9a2c-5e7dec718f34_array.txt",
+      "PackagePath": "staticwebassets\\uploads\\defff1a0-d5df-41a7-9a2c-5e7dec718f34_array.txt"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\e16abb65-6bbd-408e-b02e-c6ea72a12170_hh.txt",
+      "PackagePath": "staticwebassets\\uploads\\e16abb65-6bbd-408e-b02e-c6ea72a12170_hh.txt"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\e5469ac6-be39-4e26-a397-880b09208d7d_Getting Started with the Entity Framework 4.1 using ASP.NET MVC (3).pdf",
+      "PackagePath": "staticwebassets\\uploads\\e5469ac6-be39-4e26-a397-880b09208d7d_Getting Started with the Entity Framework 4.1 using ASP.NET MVC (3).pdf"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\e754a027-c9b1-4000-8370-822f1284fbfc_array.txt",
+      "PackagePath": "staticwebassets\\uploads\\e754a027-c9b1-4000-8370-822f1284fbfc_array.txt"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\e8a3145f-62d2-42e7-a284-aca1057bbb94_array.txt",
+      "PackagePath": "staticwebassets\\uploads\\e8a3145f-62d2-42e7-a284-aca1057bbb94_array.txt"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\eb37aaa1-2777-4585-8224-623c45829406_45.pdf",
+      "PackagePath": "staticwebassets\\uploads\\eb37aaa1-2777-4585-8224-623c45829406_45.pdf"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\ed671b91-47bb-4954-a43f-b6143256f819_MOTHER.jpg",
+      "PackagePath": "staticwebassets\\uploads\\ed671b91-47bb-4954-a43f-b6143256f819_MOTHER.jpg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\ed768497-5296-4766-b0d5-adef73764ccc_Copy of mac address.xlsx",
+      "PackagePath": "staticwebassets\\uploads\\ed768497-5296-4766-b0d5-adef73764ccc_Copy of mac address.xlsx"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\f15e3ab2-d0d7-440f-964d-9b9cf7af57b3_MOTHER.jpg",
+      "PackagePath": "staticwebassets\\uploads\\f15e3ab2-d0d7-440f-964d-9b9cf7af57b3_MOTHER.jpg"
+    },
+    {
+      "Id": "D:\\water\\ElectronicSignature\\wwwroot\\uploads\\fea02ead-ffe8-48cd-87ad-f553ca54d58c_45.pdf",
+      "PackagePath": "staticwebassets\\uploads\\fea02ead-ffe8-48cd-87ad-f553ca54d58c_45.pdf"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.ElectronicSignature.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.ElectronicSignature.props",
+      "PackagePath": "build\\ElectronicSignature.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.ElectronicSignature.props",
+      "PackagePath": "buildMultiTargeting\\ElectronicSignature.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.ElectronicSignature.props",
+      "PackagePath": "buildTransitive\\ElectronicSignature.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

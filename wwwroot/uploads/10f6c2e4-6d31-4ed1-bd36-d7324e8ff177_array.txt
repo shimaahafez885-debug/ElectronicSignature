@@ -1,0 +1,8 @@
+numbers = [123, 456, 789, 101, 234]
+result = [0] * len(str(numbers[0]))
+
+for i in range(len(str(numbers[0]))):
+    for num in numbers:
+        result[i] += int(str(num)[i])
+
+print(result)

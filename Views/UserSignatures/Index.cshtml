@@ -1,0 +1,44 @@
+﻿@model IEnumerable<ElectronicSignature.Models.Signature>
+
+@{
+    ViewData["Title"] = "User Signatures List";
+}
+
+<h2>@ViewData["Title"]</h2>
+
+<p>
+    <a asp-action="Create" class="btn btn-primary">Add New Signature</a>
+</p>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Signature ID</th>
+            <th>Signer</th>
+            <th>Signed Date</th>
+            <th>Signature Image</th>
+            <th>Document</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.SignatureId</td>
+                <td>@item.Signer.UserName</td>
+                <td>@item.SignedDate.ToString("g")</td>
+                <td>
+                    <img src="@Url.Content(item.SignatureImage)" alt="Signature" style="width: 100px; height: auto;" />
+                </td>
+                <td>@item.Document?.Title ?? "N/A"</td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@item.SignatureId" class="btn btn-warning">Edit</a>
+                    <a asp-action="Details" asp-route-id="@item.SignatureId" class="btn btn-info">Details</a>
+                    <a asp-action="Delete" asp-route-id="@item.SignatureId" class="btn btn-danger">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+

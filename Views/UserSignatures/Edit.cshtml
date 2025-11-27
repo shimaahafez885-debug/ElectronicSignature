@@ -1,0 +1,34 @@
+﻿@model ElectronicSignature.ViewModels.UserSignatureViewModel
+
+@{
+    ViewData["Title"] = "Edit User Signature";
+}
+
+<h2>@ViewData["Title"]</h2>
+
+<form asp-action="Edit" enctype="multipart/form-data">
+    <input type="hidden" asp-for="SignatureId" />
+    <input type="hidden" asp-for="SignatureImage" />
+
+    <div class="form-group">
+        <label asp-for="UserId"></label>
+        <select asp-for="UserId" asp-items="Model.Users" class="form-control"></select>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="SignedDate"></label>
+        <input asp-for="SignedDate" class="form-control" />
+    </div>
+
+    <div class="form-group">
+        <label>Upload New Signature Image</label>
+        <input type="file" name="newSignatureImage" class="form-control" />
+    </div>
+    <button type="submit" class="btn btn-primary">Save</button>
+</form>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

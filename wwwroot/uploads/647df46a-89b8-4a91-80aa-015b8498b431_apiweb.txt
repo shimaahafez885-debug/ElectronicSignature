@@ -1,0 +1,9 @@
+{
+  "dealId": 1,
+  "title": "sample",
+  "imageData": "string",
+  "imageMimeType": "string",
+  "pdf": "45.pdf",
+  "clickCount": 10,
+  "imagePath": "C:\\Users\\shimaa.it\\Downloads\\images (16).jpg"
+}

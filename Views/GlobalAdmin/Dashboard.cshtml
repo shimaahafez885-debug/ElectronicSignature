@@ -1,0 +1,96 @@
+﻿@model ElectronicSignature.ViewModel.GlobalAdminDashboardViewModel
+
+@{
+    ViewData["Title"] = "Global Admin Dashboard";
+}
+
+<h2>@ViewData["Title"]</h2>
+
+<div class="row">
+    <div class="col-md-4">
+        <div class="card text-white bg-primary mb-3">
+            <div class="card-header">Total Documents</div>
+            <div class="card-body">
+                <h5 class="card-title">@Model.TotalDocuments</h5>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card text-white bg-success mb-3">
+            <div class="card-header">Signed Documents</div>
+            <div class="card-body">
+                <h5 class="card-title">@Model.SignedDocuments</h5>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card text-white bg-warning mb-3">
+            <div class="card-header">Unsigned Documents</div>
+            <div class="card-body">
+                <h5 class="card-title">@Model.UnsignedDocuments</h5>
+            </div>
+        </div>
+    </div>
+</div>
+
+<h3>Recently Uploaded Documents</h3>
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Title</th>
+            <th>Uploader</th>
+            <th>Upload Date</th>
+            <th>signer</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var doc in Model.RecentlyUploadedDocuments)
+        {
+            <tr>
+                <td>@doc.Title</td>
+                <td>@doc.UploaderName</td>
+                <td>@doc.UploadDate.ToString("yyyy-MM-dd")</td>
+               <td>@doc.signerName</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<h3>Recently Signed Documents</h3>
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Title</th>
+            <th>Uploader</th>
+            <th>Upload Date</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var doc in Model.RecentlySignedDocuments)
+        {
+            <tr>
+                <td>@doc.Title</td>
+                <td>@doc.UploaderName</td>
+                <td>@doc.UploadDate.ToString("yyyy-MM-dd")</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<div>
+    <a asp-action="Index" class="btn btn-secondary">Back to Home</a>
+</div>
+
+@{
+    ViewData["Title"] = "Global Admin Home";
+}
+
+<h2>Welcome to the Global Admin Panel</h2>
+
+<p>
+    Use the navigation menu to access different functionalities of the system.
+</p>
+
+<div>
+    <a asp-action="Dashboard" class="btn btn-primary">Go to Dashboard</a>
+</div>

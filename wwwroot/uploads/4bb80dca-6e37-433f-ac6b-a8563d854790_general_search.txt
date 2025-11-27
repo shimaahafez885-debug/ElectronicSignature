@@ -1,0 +1,48 @@
+create proc spgeneralsearch
+
+ 
+@ID Nvarchar (50)
+as 
+SELECT
+      [deviceName] as 'نوع الجهاز',
+      [Device_Model] as 'موديل الجهاز' ,
+      [SERIAL_NO] as  'رقم السيريال'
+      ,CONVERT(NVARCHAR,[ENTRY_DATE],103) as  ' تاريخ دخول الجهاز '
+      ,[PROBLEM_DESCRIPTIN] as  'وصف المشكلة '
+      ,[IT_NAME] as  ' الموظف المستلم للجهاز'
+	  ,[EMP_NAME] as  ' الموظف المسلم للجهاز'
+	  ,[Branch_Name] as  '  الفرع'
+	  ,[Dept_Name] as  ' الإدارة  '
+      ,[NATIONAL_ID] AS 'الرقم القومي '
+	  ,[DEVICE DETAILS].MOBILE_PHONE as 'رقم التليفون '
+	  ,DD_ID
+  FROM [dbo].[DEVICE DETAILS],[EMPLOYEES],[IT_EMPLOYEE],[Branch],[Department],[Device],[Device_Type], dbo.[DEVICE STATUS]
+  where [EMPLOYEES].MOBILE_PHONE=[DEVICE DETAILS].MOBILE_PHONE and 
+  [IT_EMPLOYEE].IT_ID= [DEVICE DETAILS].IT_ID and 
+  [Branch].Branch_ID=[EMPLOYEES].BRANCH_ID and 
+  [Department].Dept_ID=[EMPLOYEES].DEPT_ID and
+  [Device].Serial_Number = [DEVICE DETAILS].SERIAL_NO and
+  [Device_Type].deviceType_ID=[Device].deviceType_ID
+  and dbo.[DEVICE STATUS].DS_ID=dbo.[DEVICE DETAILS].DD_ID
+  and [DEVICE DETAILS].Status=0 and 
+ ( [SERIAL_NO]  like '%' +@ID+ '%'
+ or CONVERT(NVARCHAR,[ENTRY_DATE],103)  like '%' +@ID+ '%'
+ or [PROBLEM_DESCRIPTIN]  like '%' +@ID+ '%'
+ or [IT_NAME]  like '%' +@ID+ '%'
+ or [EMP_NAME]  like '%' +@ID+ '%'
+ or [Branch_Name]  like '%' +@ID+ '%'
+or [Dept_Name] like '%' +@ID+ '%'
+or [deviceName] like '%' +@ID+ '%'
+or [Device_Model] like '%' +@ID+ '%' 
+or [NATIONAL_ID] like '%' +@ID+ '%' 
+or [DEVICE DETAILS].MOBILE_PHONE like '%' +@ID+ '%'  )
+
+
+select D.Serial_Number 'سيريال الجهاز'
+,Device_Model  'موديل الجهاز'
+, deviceName 'نوع الجهاز'
+,DEVICE_STATUS 'حالة الجهاز'
+
+from Device_Type DT,Device D, dbo.[DEVICE STATUS],dbo.[DEVICE DETAILS]
+where DT.deviceType_ID = D.deviceType_ID and 
+ dbo.[DEVICE STATUS].DS_ID=dbo.[DEVICE DETAILS].DD_ID

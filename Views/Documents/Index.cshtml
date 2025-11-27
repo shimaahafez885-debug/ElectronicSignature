@@ -1,0 +1,78 @@
+﻿@model IEnumerable<ElectronicSignature.Models.Document>
+
+@{
+    ViewData["Title"] = "Document List";
+}
+
+<h1>Document List</h1>
+
+<p>
+    <a asp-action="Create" class="btn btn-primary">Create New Document</a>
+</p>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.Title)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.UploadDate)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Uploader.UserName)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.AssignedTo.UserName)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.IsSigned)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>
+                    @Html.DisplayFor(modelItem => item.Title)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.UploadDate)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.Uploader.UserName)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.AssignedTo.UserName)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.IsSigned)
+                </td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@item.DocumentId" class="btn btn-sm btn-warning">Edit</a> |
+                    <a asp-action="Details" asp-route-id="@item.DocumentId" class="btn btn-sm btn-info">Details</a> |
+                    <a asp-action="Delete" asp-route-id="@item.DocumentId" class="btn btn-sm btn-danger">Delete</a> |
+                    @if (!item.IsSigned)
+                    {
+                        <a asp-action="Sign" asp-route-id="@item.DocumentId" class="btn btn-sm btn-success">Sign</a>
+
+
+
+                        <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.9.359/pdf.min.js"></script>
+                        <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.9.359/pdf.worker.min.js"></script>
+
+                    }
+
+                    @if (item.IsSigned)
+                    {
+                        <a asp-action="DownloadSignedDocument" asp-route-id="@item.DocumentId" class="btn btn-sm btn-success">download</a>
+                        <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.9.359/pdf.min.js"></script>
+                        <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.9.359/pdf.worker.min.js"></script>
+                    }
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

@@ -1,0 +1,14 @@
+D:\water\ElectronicSignature\obj\Debug\net8.0\ElectronicSignature - Backup.csproj.AssemblyReference.cache
+D:\water\ElectronicSignature\obj\Debug\net8.0\Interop.Microsoft.Office.Interop.Word.dll
+D:\water\ElectronicSignature\obj\Debug\net8.0\Interop.Microsoft.Office.Core.dll
+D:\water\ElectronicSignature\obj\Debug\net8.0\Interop.ACTIVEXLib.dll
+D:\water\ElectronicSignature\obj\Debug\net8.0\Interop.Microsoft.Office.Interop.Access.Dao.dll
+D:\water\ElectronicSignature\obj\Debug\net8.0\Interop.SkypeSDK.dll
+D:\water\ElectronicSignature\obj\Debug\net8.0\ElectronicSignature - Backup.csproj.ResolveComReference.cache
+D:\water\ElectronicSignature\obj\Debug\net8.0\ElectronicSignature - Backup.GeneratedMSBuildEditorConfig.editorconfig
+D:\water\ElectronicSignature\obj\Debug\net8.0\ElectronicSignature - Backup.AssemblyInfoInputs.cache
+D:\water\ElectronicSignature\obj\Debug\net8.0\ElectronicSignature - Backup.AssemblyInfo.cs
+D:\water\ElectronicSignature\obj\Debug\net8.0\ElectronicSignature - Backup.csproj.CoreCompileInputs.cache
+D:\water\ElectronicSignature\obj\Debug\net8.0\ElectronicSignature - Backup.MvcApplicationPartsAssemblyInfo.cache
+D:\water\ElectronicSignature\obj\Debug\net8.0\ElectronicSignature - Backup.RazorAssemblyInfo.cache
+D:\water\ElectronicSignature\obj\Debug\net8.0\ElectronicSignature - Backup.RazorAssemblyInfo.cs

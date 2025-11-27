@@ -1,0 +1,39 @@
+{
+  "version": "1.0",
+  "defaultProvider": "cdnjs",
+  "libraries": [
+    {
+      "library": "pdf.js@4.4.168",
+      "destination": "wwwroot/lib/pdf.js/pdf-lib.min.mjs"
+    },
+    {
+      "library": "editor.js@2.26.5",
+      "destination": "wwwroot/js/editor.js/"
+    },
+    {
+      "provider": "jsdelivr",
+      "library": "@coolbytes/editorjs-header@1.0.2",
+      "destination": "wwwroot/lib/coolbytes/editorjs-header/"
+    },
+    {
+      "provider": "jsdelivr",
+      "library": "@blade47/editorjs-image@2.9.1",
+      "destination": "wwwroot/lib/blade47/editorjs-image/"
+    },
+    {
+      "provider": "jsdelivr",
+      "library": "@editorjs/editorjs@2.30.5",
+      "destination": "wwwroot/lib/editorjs/editorjs/"
+    },
+    {
+      "provider": "jsdelivr",
+      "library": "@editorjs/header@2.8.7",
+      "destination": "wwwroot/lib/editorjs/header/"
+    },
+    {
+      "provider": "jsdelivr",
+      "library": "@editorjs/image@2.9.3",
+      "destination": "wwwroot/lib/editorjs/image/"
+    }
+  ]
+}

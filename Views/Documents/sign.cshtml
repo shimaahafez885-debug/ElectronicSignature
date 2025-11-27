@@ -1,0 +1,125 @@
+﻿@model ElectronicSignature.ViewModel.SignDocumentViewModel
+
+@{
+    ViewData["Title"] = "Sign Document";
+    var scriptNonce = ViewData["ScriptNonce"];
+    var styleNonce = ViewData["StyleNonce"];
+}
+
+<style nonce="@Context.Items["CspNonce"]">
+    #docxContainer {
+        position: relative;
+    }
+
+    .signatureImage {
+        position: absolute;
+        cursor: move;
+    }
+</style>
+
+<h2>@ViewData["Title"]</h2>
+
+<form asp-action="Sign" method="post" enctype="multipart/form-data">
+    <input type="hidden" asp-for="DocumentId" />
+    <input type="hidden" asp-for="Title" />
+    <input type="hidden" asp-for="PdfFilePath" />
+    <input type="hidden" asp-for="UserSignatureFilePath" />
+    <input type="hidden" asp-for="AssignedToId" />
+    <input type="hidden" id="signature-placements" name="SignaturePlacementsJson" />
+
+    <div>
+        <label asp-for="Title"></label>
+        <input asp-for="Title" readonly />
+    </div>
+
+    <div>
+        <label>Document</label>
+        <div id="docxContainer" style="width: 70%; height: 500px; overflow: auto;">
+            <object id="pdfDocument" data="@Url.Content($"~/uploads/{System.IO.Path.GetFileName(Model.PdfFilePath)}")" type="application/pdf" width="600" height="800"></object>
+        </div>
+    </div>
+
+    <div>
+        <label>Drag and Drop Signature:</label>
+        <div id="signatureCanvas" style="border: 1px solid #000; width: 150px; height: 100px; position: relative;">
+            <img id="signatureImage" src="@Url.Content(Model.UserSignatureFilePath)" style="position: absolute; width: 100px; height: 50px;" />
+        </div>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Sign Document</button>
+</form>
+
+<button id="downloadButton" class="btn btn-success" style="display:none;">Download Signed Document</button>
+
+@section Scripts {
+    <script nonce="@Context.Items["CspNonce"]">
+        document.addEventListener('DOMContentLoaded', function () {
+            const docxContainer = document.getElementById('docxContainer');
+            const signatureCanvas = document.getElementById('signatureCanvas');
+            const signatureImage = document.getElementById('signatureImage');
+            const downloadButton = document.getElementById('downloadButton');
+            let isDragging = false;
+            let offsetX, offsetY;
+
+            function makeDraggable(img) {
+                img.addEventListener('mousedown', function (e) {
+                    isDragging = true;
+                    offsetX = e.clientX - img.offsetLeft;
+                    offsetY = e.clientY - img.offsetTop;
+                    e.preventDefault(); // Prevent default to avoid text selection
+                });
+
+                document.addEventListener('mousemove', function (e) {
+                    if (isDragging) {
+                        const x = e.clientX - offsetX;
+                        const y = e.clientY - offsetY;
+                        img.style.left = `${x}px`;
+                        img.style.top = `${y}px`;
+                    }
+                });
+
+                document.addEventListener('mouseup', function () {
+                    if (isDragging) {
+                        isDragging = false;
+                    }
+                });
+            }
+
+            function loadDocxContent() {
+                fetch('@Url.Action("GetDocumentContent", "Documents", new { id = Model.DocumentId })')
+                    .then(response => response.arrayBuffer())
+                    .then(arrayBuffer => {
+                        mammoth.convertToHtml({ arrayBuffer: arrayBuffer })
+                            .then(result => {
+                                docxContainer.innerHTML = result.value;
+                            })
+                            .catch(err => console.error(err));
+                    })
+                    .catch(err => console.error(err));
+            }
+
+            makeDraggable(signatureImage);
+            loadDocxContent();
+
+            document.querySelector('form').addEventListener('submit', function (e) {
+                const placements = [{
+                    X: parseFloat(signatureImage.style.left) || 0,
+                    Y: parseFloat(signatureImage.style.top) || 0,
+                    Width: signatureImage.offsetWidth,
+                    Height: signatureImage.offsetHeight,
+                    PageNumber: 1 // Adjust this if your implementation supports multiple pages
+                }];
+                document.getElementById('signature-placements').value = JSON.stringify(placements);
+            });
+
+            if (@Model.IsSigned.ToString().ToLower()) {
+                downloadButton.style.display = 'block';
+            }
+
+            downloadButton.addEventListener('click', function () {
+                window.location.href = '@Url.Action("DownloadSignedDocument", "Documents", new { id = Model.DocumentId })';
+            });
+        });
+    </script>
+}
+
